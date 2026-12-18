@@ -97,5 +97,21 @@ nhanes_pa_quantile(
 )
 
 ## -----------------------------------------------------------------------------
+map_nhanes_pa_zscores(study_data, id = "id")
+
+## -----------------------------------------------------------------------------
+map_nhanes_pa_zscores(study_data, id = "id", zscore_col = NULL,
+                      wave = "2013-2014")
+
+## -----------------------------------------------------------------------------
+nhanes_pa_zscore(15000, age = 25, sex = "Female", measure = "mims")
+nhanes_pa_zscore(15000, age = 25, sex = "Female", measure = "mims",
+                 weighted = FALSE)
+
+## -----------------------------------------------------------------------------
+stats <- nhanes_pa_reference_stats()
+stats[stats$measure == "PAXMTSM" & stats$gender == "Female", ]
+
+## -----------------------------------------------------------------------------
 suppressWarnings(nhanes_pa_age_category(c(8, 25, 84, 90)))
 

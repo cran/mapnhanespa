@@ -1,6 +1,6 @@
 Package: mapnhanespa
 Title: Map Quantiles for Physical Activity from 'NHANES'
-Version: 0.4.0
+Version: 0.5.0
 Authors@R: 
     c(
     person(given = "John",
@@ -32,10 +32,10 @@ VignetteBuilder: knitr
 Imports: dplyr, purrr, survey
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-11-09 21:34:35 UTC; johnmuschelli
+Packaged: 2026-12-17 20:21:36 UTC; johnmuschelli
 Author: John Muschelli [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6469-1750>),
   Lily Koffman [aut] (ORCID: <https://orcid.org/0000-0003-1543-2896>)
 Maintainer: John Muschelli <muschellij2@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-09 22:00:02 UTC
+Date/Publication: 2026-12-18 23:20:02 UTC
